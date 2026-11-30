@@ -1,0 +1,19 @@
+# Linux Kernel Module (kbuild) build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.mod.o
+*.unsigned
+modules.order
+Module.symvers
+.*.cmd
+*.cmd
+.tmp_versions/
+
+# Tooling lokal (bear & clangd)
+compile_commands.json
+.cache/
+
+# Konfigurasi lokal VSCodium
+.vscode/
